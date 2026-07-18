@@ -1,0 +1,482 @@
+[
+  {
+    "ref_id": "cite_001",
+    "citation_text": "Archaeological evidence from the Forum Romanum indicates that monumental construction began in the late sixth century BCE, coinciding with the traditional date for the expulsion of the monarchy (Marchetti and Ferrara, 1995).",
+    "status": "OK",
+    "label": "EXACT",
+    "score": 0.9415,
+    "overlap": 0.9369,
+    "sequence": 0.9598,
+    "page": 1,
+    "matched_text": "Archaeological evidence from the Forum Romanum indicates that monumental construction began in the late sixth century BCE, coinciding with the traditional date for the expulsion of",
+    "match_image": "cite_001\\match.png",
+    "header_image": "cite_001\\header.png",
+    "file_path": "C:\\Users\\husse\\OneDrive\\Desktop\\citation extractor\\runs\\ad2a87f7cc32\\refs\\REF1_Marchetti_1995.pdf",
+    "source_file": "REF1_Marchetti_1995.pdf",
+    "marker": "marchetti/ferrara 1995",
+    "alternatives": [
+      {
+        "file": "REF1_Marchetti_1995.pdf",
+        "content": 0.9415,
+        "affinity": 1.0,
+        "combined": 1.2415
+      },
+      {
+        "file": "REF2_Delacroix_2008.pdf",
+        "content": 0.1554,
+        "affinity": 0.0,
+        "combined": 0.1554
+      },
+      {
+        "file": "REF3_Okonkwo_2005.pdf",
+        "content": 0.1309,
+        "affinity": 0.0,
+        "combined": 0.1309
+      }
+    ],
+    "other_candidates": [
+      {
+        "page": 2,
+        "score": 0.2192,
+        "text": "a contemporary record, since no continuous written history of Rome existed before the third century BCE. What survives is a reconstruction, shaped by the political concerns of the late Republic and projected backwards onto a period for which documentary evidence was already lost. Patrician control of the early Republic was contested through a prolonged sequence of political struggles, culminating "
+      },
+      {
+        "page": 1,
+        "score": 0.1095,
+        "text": "ARTICLE The Formation of the Roman Republic: Archaeology and the Literary Tradition Alessandra Marchetti and Luca Ferrara Department of Classical Archaeology, Institute for Mediterranean Antiquity Received 3 March 1994 Revised 18 October 1994 Accepted 7 January 1995 DOI: 10.1000/jams.1995.12044 ABSTRACT The transition from monarchy to republic at Rome remains among the most contested problems in e"
+      }
+    ]
+  },
+  {
+    "ref_id": "cite_002",
+    "citation_text": "No continuous written history of Rome existed before the third century BCE, and so the annalistic tradition cannot be read as a contemporary record (Marchetti and Ferrara, 1995).",
+    "status": "OK",
+    "label": "STRONG",
+    "score": 0.7767,
+    "overlap": 0.8547,
+    "sequence": 0.4648,
+    "page": 2,
+    "matched_text": "the annalistic tradition The literary tradition preserved by later annalists cannot be treated as a contemporary record, since no continuous written history of Rome existed before the third century BCE. What survives is a reconstruction,",
+    "match_image": "cite_002\\match.png",
+    "header_image": "cite_002\\header.png",
+    "file_path": "C:\\Users\\husse\\OneDrive\\Desktop\\citation extractor\\runs\\ad2a87f7cc32\\refs\\REF1_Marchetti_1995.pdf",
+    "source_file": "REF1_Marchetti_1995.pdf",
+    "marker": "marchetti/ferrara 1995",
+    "alternatives": [
+      {
+        "file": "REF1_Marchetti_1995.pdf",
+        "content": 0.7767,
+        "affinity": 1.0,
+        "combined": 1.0767
+      },
+      {
+        "file": "REF2_Delacroix_2008.pdf",
+        "content": 0.1758,
+        "affinity": 0.0,
+        "combined": 0.1758
+      },
+      {
+        "file": "REF3_Okonkwo_2005.pdf",
+        "content": 0.1653,
+        "affinity": 0.0,
+        "combined": 0.1653
+      }
+    ],
+    "other_candidates": [
+      {
+        "page": 1,
+        "score": 0.3116,
+        "text": "history. This paper sets the archaeological record of the Forum Romanum against the annalistic tradition transmitted by later authors, and argues that the two bodies of evidence answer different questions and should not be harmonised uncritically. 1. The archaeological horizon Archaeological evidence from the Forum Romanum indicates that monumental construction began in the late sixth century BCE,"
+      },
+      {
+        "page": 2,
+        "score": 0.2241,
+        "text": "Licinio-Sextian laws of 367 BCE, which opened the consulship to plebeians. The gradual character of this process argues against any single constitutional founding moment. 3. Conclusions The archaeological and literary records should be read in"
+      }
+    ]
+  },
+  {
+    "ref_id": "cite_003",
+    "citation_text": "The constitutional settlement was in any case gradual: plebeian access to the consulship was secured only in 367 BCE, after generations of conflict (Marchetti and Ferrara, 1995).",
+    "status": "BELOW_THRESHOLD",
+    "label": "WEAK",
+    "score": 0.3708,
+    "overlap": 0.391,
+    "sequence": 0.2896,
+    "page": 2,
+    "matched_text": "Licinio-Sextian laws of 367 BCE, which opened the consulship to plebeians. The gradual character of this process argues against any single constitutional founding moment. 3. Conclusions The archaeological and literary records should be read in parallel rather than merged. Where they converge, the",
+    "match_image": "",
+    "header_image": "cite_003\\header.png",
+    "file_path": "C:\\Users\\husse\\OneDrive\\Desktop\\citation extractor\\runs\\ad2a87f7cc32\\refs\\REF1_Marchetti_1995.pdf",
+    "source_file": "REF1_Marchetti_1995.pdf",
+    "marker": "marchetti/ferrara 1995",
+    "alternatives": [
+      {
+        "file": "REF1_Marchetti_1995.pdf",
+        "content": 0.3708,
+        "affinity": 1.0,
+        "combined": 0.6708
+      },
+      {
+        "file": "REF2_Delacroix_2008.pdf",
+        "content": 0.117,
+        "affinity": 0.0,
+        "combined": 0.117
+      },
+      {
+        "file": "REF3_Okonkwo_2005.pdf",
+        "content": 0.0795,
+        "affinity": 0.0,
+        "combined": 0.0795
+      }
+    ],
+    "other_candidates": [
+      {
+        "page": 2,
+        "score": 0.1339,
+        "text": "later constitutional sense had come into being. 2. The limits of the"
+      },
+      {
+        "page": 1,
+        "score": 0.1205,
+        "text": "that monumental construction began in the late sixth century BCE, coinciding with"
+      }
+    ]
+  },
+  {
+    "ref_id": "cite_004",
+    "citation_text": "By the middle of the first century BCE the population of the city had reached approximately one million inhabitants, making it the largest urban centre in the ancient Mediterranean (Delacroix, 2008).",
+    "status": "OK",
+    "label": "EXACT",
+    "score": 0.9314,
+    "overlap": 0.9199,
+    "sequence": 0.9774,
+    "page": 1,
+    "matched_text": "middle of the first century BCE the population of the city had reached approximately one million inhabitants, making it the largest urban centre in the ancient Mediterranean.",
+    "match_image": "cite_004\\match.png",
+    "header_image": "cite_004\\header.png",
+    "file_path": "C:\\Users\\husse\\OneDrive\\Desktop\\citation extractor\\runs\\ad2a87f7cc32\\refs\\REF2_Delacroix_2008.pdf",
+    "source_file": "REF2_Delacroix_2008.pdf",
+    "marker": "delacroix 2008",
+    "alternatives": [
+      {
+        "file": "REF2_Delacroix_2008.pdf",
+        "content": 0.9314,
+        "affinity": 1.0,
+        "combined": 1.2314
+      },
+      {
+        "file": "REF3_Okonkwo_2005.pdf",
+        "content": 0.1456,
+        "affinity": 0.0,
+        "combined": 0.1456
+      },
+      {
+        "file": "REF1_Marchetti_1995.pdf",
+        "content": 0.1435,
+        "affinity": 0.0,
+        "combined": 0.1435
+      }
+    ],
+    "other_candidates": [
+      {
+        "page": 1,
+        "score": 0.2275,
+        "text": "Aqua Appia of 312 BCE, to eleven separate lines by the early imperial period, delivering an estimated one million cubic metres of water each day. Maintenance of these channels required a permanent administrative apparatus and a standing workforce. 3. Grain Grain distribution to the urban poor, formalised under the lex Frumentaria, imposed a permanent"
+      },
+      {
+        "page": 1,
+        "score": 0.2199,
+        "text": "Papers in Roman Urbanism Volume 19 pp. 103–138 School of Urban History, Rome ORIGINAL RESEARCH Urban Growth and Public Works in the Late Republic Henri Delacroix Centre for Urban History of the Ancient World, Lyon Corresponding author: h.delacroix@cuhaw.example DOI: 10.1000/pru.2008.19103 Abstract Between the Second Punic War and the accession of Augustus the city of"
+      }
+    ]
+  },
+  {
+    "ref_id": "cite_005",
+    "citation_text": "The aqueduct network grew from the single Aqua Appia of 312 BCE to eleven lines by the early imperial period (Delacroix, 2008).",
+    "status": "OK",
+    "label": "EXACT",
+    "score": 0.8911,
+    "overlap": 0.9023,
+    "sequence": 0.8465,
+    "page": 1,
+    "matched_text": "The aqueduct network expanded from a single channel, the Aqua Appia of 312 BCE, to eleven separate lines by the early imperial period,",
+    "match_image": "cite_005\\match.png",
+    "header_image": "cite_005\\header.png",
+    "file_path": "C:\\Users\\husse\\OneDrive\\Desktop\\citation extractor\\runs\\ad2a87f7cc32\\refs\\REF2_Delacroix_2008.pdf",
+    "source_file": "REF2_Delacroix_2008.pdf",
+    "marker": "delacroix 2008",
+    "alternatives": [
+      {
+        "file": "REF2_Delacroix_2008.pdf",
+        "content": 0.8911,
+        "affinity": 1.0,
+        "combined": 1.1911
+      },
+      {
+        "file": "REF1_Marchetti_1995.pdf",
+        "content": 0.2238,
+        "affinity": 0.0,
+        "combined": 0.2238
+      },
+      {
+        "file": "REF3_Okonkwo_2005.pdf",
+        "content": 0.1252,
+        "affinity": 0.0,
+        "combined": 0.1252
+      }
+    ],
+    "other_candidates": [
+      {
+        "page": 1,
+        "score": 0.169,
+        "text": "distribution and building programmes as a single interlocking system, and considers the political consequences of managing a city of that size. 1. The scale of the problem By the middle of the first century BCE the population"
+      },
+      {
+        "page": 1,
+        "score": 0.0764,
+        "text": "the ancient Mediterranean. No comparable concentration of people would be seen in Europe again for well over a"
+      }
+    ]
+  },
+  {
+    "ref_id": "cite_006",
+    "citation_text": "Free grain handouts to poorer residents created a lasting logistical strain on government and made the political calm of the capital dependent on sea shipments from overseas provinces (Delacroix, 2008).",
+    "status": "BELOW_THRESHOLD",
+    "label": "NO_MATCH",
+    "score": 0.2294,
+    "overlap": 0.1545,
+    "sequence": 0.5291,
+    "page": 1,
+    "matched_text": "3. Grain Grain distribution to the urban poor, formalised under the lex Frumentaria, imposed a permanent logistical burden on the state and tied the political stability of the capital to maritime",
+    "match_image": "",
+    "header_image": "cite_006\\header.png",
+    "file_path": "C:\\Users\\husse\\OneDrive\\Desktop\\citation extractor\\runs\\ad2a87f7cc32\\refs\\REF2_Delacroix_2008.pdf",
+    "source_file": "REF2_Delacroix_2008.pdf",
+    "marker": "delacroix 2008",
+    "alternatives": [
+      {
+        "file": "REF2_Delacroix_2008.pdf",
+        "content": 0.2294,
+        "affinity": 1.0,
+        "combined": 0.5294
+      },
+      {
+        "file": "REF3_Okonkwo_2005.pdf",
+        "content": 0.1499,
+        "affinity": 0.0,
+        "combined": 0.1499
+      },
+      {
+        "file": "REF1_Marchetti_1995.pdf",
+        "content": 0.1109,
+        "affinity": 0.0,
+        "combined": 0.1109
+      }
+    ],
+    "other_candidates": [
+      {
+        "page": 1,
+        "score": 0.1176,
+        "text": "paper examines water supply, grain distribution and building programmes as a single interlocking system, and considers the political consequences of"
+      },
+      {
+        "page": 1,
+        "score": 0.1013,
+        "text": "water, grain, building materials had to be drawn from progressively greater distances, and each became in consequence a matter of state policy. 2. Water The aqueduct network expanded from a single"
+      }
+    ]
+  },
+  {
+    "ref_id": "cite_007",
+    "citation_text": "Coin finds from western provincial sites show a sharp decline in circulation after 400 CE, with silver issues almost disappearing from the archaeological record by the middle of the fifth century (Okonkwo and Vance, 2005).",
+    "status": "OK",
+    "label": "EXACT",
+    "score": 0.9352,
+    "overlap": 0.934,
+    "sequence": 0.9398,
+    "page": 1,
+    "matched_text": "evidence Coin finds from western provincial sites show a sharp decline in circulation after 400 CE, with silver issues almost disappearing from the archaeological record by the middle of the fifth century. The pattern is",
+    "match_image": "cite_007\\match.png",
+    "header_image": "cite_007\\header.png",
+    "file_path": "C:\\Users\\husse\\OneDrive\\Desktop\\citation extractor\\runs\\ad2a87f7cc32\\refs\\REF3_Okonkwo_2005.pdf",
+    "source_file": "REF3_Okonkwo_2005.pdf",
+    "marker": "okonkwo/vance 2005",
+    "alternatives": [
+      {
+        "file": "REF3_Okonkwo_2005.pdf",
+        "content": 0.9352,
+        "affinity": 1.0,
+        "combined": 1.2352
+      },
+      {
+        "file": "REF1_Marchetti_1995.pdf",
+        "content": 0.1704,
+        "affinity": 0.0,
+        "combined": 0.1704
+      },
+      {
+        "file": "REF2_Delacroix_2008.pdf",
+        "content": 0.149,
+        "affinity": 0.0,
+        "combined": 0.149
+      }
+    ],
+    "other_candidates": [
+      {
+        "page": 1,
+        "score": 0.1317,
+        "text": "consumption. 3. Fiscal consequences Fiscal pressure on the western provinces intensified as military expenditure rose, and the state increasingly relied on payments in kind rather than coin, a"
+      },
+      {
+        "page": 2,
+        "score": 0.1035,
+        "text": "necessarily shortened. 4. Conclusion The western empire did not simply lose battles. It lost the economic integration that had made a centralised state affordable in the first place."
+      }
+    ]
+  },
+  {
+    "ref_id": "cite_008",
+    "citation_text": "Pottery distribution offers a parallel signal: African Red Slip ware shrank from a market spanning the whole Mediterranean to a thin coastal strip in roughly three generations (Okonkwo and Vance, 2005).",
+    "status": "OK",
+    "label": "REVIEW",
+    "score": 0.4242,
+    "overlap": 0.3929,
+    "sequence": 0.5491,
+    "page": 1,
+    "matched_text": "visible in the collapse of African Red Slip ware distribution, which contracted from a Mediterranean-wide market to a narrow coastal zone within three generations. Pottery",
+    "match_image": "cite_008\\match.png",
+    "header_image": "cite_008\\header.png",
+    "file_path": "C:\\Users\\husse\\OneDrive\\Desktop\\citation extractor\\runs\\ad2a87f7cc32\\refs\\REF3_Okonkwo_2005.pdf",
+    "source_file": "REF3_Okonkwo_2005.pdf",
+    "marker": "okonkwo/vance 2005",
+    "alternatives": [
+      {
+        "file": "REF3_Okonkwo_2005.pdf",
+        "content": 0.4242,
+        "affinity": 1.0,
+        "combined": 0.7242
+      },
+      {
+        "file": "REF1_Marchetti_1995.pdf",
+        "content": 0.1085,
+        "affinity": 0.0,
+        "combined": 0.1085
+      },
+      {
+        "file": "REF2_Delacroix_2008.pdf",
+        "content": 0.1024,
+        "affinity": 0.0,
+        "combined": 0.1024
+      }
+    ],
+    "other_candidates": [
+      {
+        "page": 1,
+        "score": 0.0981,
+        "text": "signals a contraction of the monetised economy. Once taxation in kind became normal, the administrative reach of the central government necessarily shortened. 4. Conclusion The western empire did not simply lose battles. It lost the economic integration that had"
+      },
+      {
+        "page": 1,
+        "score": 0.0691,
+        "text": "the political disintegration of the fifth century. 1. The numismatic evidence Coin finds from western provincial sites show a"
+      }
+    ]
+  },
+  {
+    "ref_id": "cite_009",
+    "citation_text": "As military costs rose, the state came to depend on payment in goods rather than currency, indicating a retreat from a money-based economy (Okonkwo and Vance, 2005).",
+    "status": "BELOW_THRESHOLD",
+    "label": "WEAK",
+    "score": 0.3315,
+    "overlap": 0.2625,
+    "sequence": 0.6073,
+    "page": 1,
+    "matched_text": "as military expenditure rose, and the state increasingly relied on payments in kind rather than coin, a shift that signals a contraction of the monetised economy. Once",
+    "match_image": "",
+    "header_image": "cite_009\\header.png",
+    "file_path": "C:\\Users\\husse\\OneDrive\\Desktop\\citation extractor\\runs\\ad2a87f7cc32\\refs\\REF3_Okonkwo_2005.pdf",
+    "source_file": "REF3_Okonkwo_2005.pdf",
+    "marker": "okonkwo/vance 2005",
+    "alternatives": [
+      {
+        "file": "REF3_Okonkwo_2005.pdf",
+        "content": 0.3315,
+        "affinity": 1.0,
+        "combined": 0.6315
+      },
+      {
+        "file": "REF2_Delacroix_2008.pdf",
+        "content": 0.1466,
+        "affinity": 0.0,
+        "combined": 0.1466
+      },
+      {
+        "file": "REF1_Marchetti_1995.pdf",
+        "content": 0.1294,
+        "affinity": 0.0,
+        "combined": 0.1294
+      }
+    ],
+    "other_candidates": [
+      {
+        "page": 1,
+        "score": 0.1205,
+        "text": "Antique ISSN 1742-0000 Economy doi:10.1000/jlae. 7 210–244 2005.7210 ARTICLE Economic Contraction and the Fall of the Western Empire Samuel Okonkwo Rachel Vance Faculty of Late Antique Studies, University of Kingsmere Abstract Explanations of the western Roman collapse have often privileged military and political narrative. This paper assembles numismatic and ceramic evidence to argue that measura"
+      },
+      {
+        "page": 2,
+        "score": 0.0962,
+        "text": "battles. It lost the economic integration that had made a centralised state affordable in the first place."
+      }
+    ]
+  },
+  {
+    "ref_id": "cite_010",
+    "citation_text": "Recent excavations at Ostia have revealed a previously unknown amphitheatre complex dating to the Flavian period (Marchetti and Ferrara, 1995).",
+    "status": "BELOW_THRESHOLD",
+    "label": "NO_MATCH",
+    "score": 0.1188,
+    "overlap": 0.0626,
+    "sequence": 0.3436,
+    "page": 1,
+    "matched_text": "reorganisation of civic space in this period, with",
+    "match_image": "",
+    "header_image": "cite_010\\header.png",
+    "file_path": "C:\\Users\\husse\\OneDrive\\Desktop\\citation extractor\\runs\\ad2a87f7cc32\\refs\\REF1_Marchetti_1995.pdf",
+    "source_file": "REF1_Marchetti_1995.pdf",
+    "marker": "marchetti/ferrara 1995",
+    "alternatives": [
+      {
+        "file": "REF1_Marchetti_1995.pdf",
+        "content": 0.1188,
+        "affinity": 1.0,
+        "combined": 0.4188
+      },
+      {
+        "file": "REF2_Delacroix_2008.pdf",
+        "content": 0.1373,
+        "affinity": 0.0,
+        "combined": 0.1373
+      },
+      {
+        "file": "REF3_Okonkwo_2005.pdf",
+        "content": 0.1264,
+        "affinity": 0.0,
+        "combined": 0.1264
+      }
+    ],
+    "other_candidates": [
+      {
+        "page": 2,
+        "score": 0.1138,
+        "text": "a reconstruction, shaped by the political concerns of the late Republic and projected backwards onto a period for"
+      },
+      {
+        "page": 2,
+        "score": 0.0737,
+        "text": "the later constitutional sense had come into being. 2. The limits"
+      }
+    ]
+  }
+]
